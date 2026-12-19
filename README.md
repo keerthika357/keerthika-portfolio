@@ -1,192 +1,154 @@
 # Keerthika S
 
-### AI Engineer | Data Analyst | Computer Science and Business Systems Graduate
+### AI Engineer | Data Analyst | Computer Science Graduate
 
-Building intelligent applications, exploring data, and turning ideas into practical solutions.
+*Building intelligent applications · Exploring data · Creating practical solutions*
 
-[Portfolio](https://keerthika357.github.io/keerthika-portfolio/) • [LinkedIn](https://linkedin.com/in/keerthika-s-056173258) • [GitHub](https://github.com/keerthika357)
+[Portfolio](https://keerthika357.github.io/keerthika-portfolio/) · [LinkedIn](https://linkedin.com/in/keerthika-s-056173258) · [GitHub](https://github.com/keerthika357)
 
 ---
 
-## ABOUT ME
+## About Me
 
-I am a 2026 Computer Science and Business Systems graduate from Dr. N.G.P. Institute of Technology, Coimbatore.
+I am a 2026 Computer Science and Business Systems graduate from **Dr. N.G.P. Institute of Technology, Coimbatore**.
 
-I am interested in Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics. I enjoy developing practical applications, working with data, and exploring technologies that solve real-world problems.
+I am passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics. I enjoy building applications, exploring datasets, and learning how technology can solve real-world problems.
 
-Currently, I am strengthening my skills in Python, SQL, Microsoft Excel, Power BI, and AI technologies while building hands-on projects.
+Currently, I am strengthening my knowledge of Python, SQL, Microsoft Excel, Power BI, and AI technologies through continuous learning and hands-on practice.
 
-- **Education:** B.Tech – Computer Science and Business Systems
-- **Graduation:** 2026
+- **Degree:** B.Tech – Computer Science and Business Systems
+- **Graduation Year:** 2026
 - **CGPA:** 7.53/10
 - **Location:** Coimbatore, Tamil Nadu, India
-- **Career Interests:** AI Engineer, Data Analyst, Software Developer
+- **Interests:** AI Engineering, Data Analytics, Machine Learning, Software Development
 
 ---
 
-## TECHNICAL SKILLS
+## Technical Skills
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Programming**
 
-### Programming
+Python · Java · SQL
 
-Python  
-Java  
-SQL
+**Data Analytics**
 
-</td>
-<td width="50%" valign="top">
+Microsoft Excel · Data Cleaning · Data Preprocessing · Data Analysis · Pivot Tables
 
-### Data Analytics
+**Data Visualization**
 
-Microsoft Excel  
-Data Cleaning  
-Data Preprocessing  
-Data Analysis  
-Pivot Tables
+Power BI · Dashboard Development · Data Visualization · Basic DAX
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Artificial Intelligence & Machine Learning**
 
-### Data Visualization
+Machine Learning · Deep Learning · CNN · TensorFlow · Keras · YOLOv8 · OpenCV
 
-Power BI  
-Dashboard Development  
-Data Visualization
+**Generative AI**
 
-</td>
-<td width="50%" valign="top">
+Large Language Models (LLMs) · Prompt Engineering · Gemini API
 
-### AI & Machine Learning
+**Web Development**
 
-Machine Learning  
-Deep Learning  
-CNN  
-TensorFlow / Keras  
-YOLOv8  
-OpenCV
+HTML · CSS · JavaScript (Basics) · React · Flask · Gradio
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Databases**
 
-### Generative AI
+MySQL · PostgreSQL · Supabase
 
-Large Language Models (LLMs)  
-Prompt Engineering  
-Gemini API
+**Tools & Core Concepts**
 
-</td>
-<td width="50%" valign="top">
-
-### Web Development
-
-HTML  
-CSS  
-JavaScript (Basics)  
-React  
-Flask  
-Gradio
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Databases
-
-MySQL  
-PostgreSQL  
-Supabase
-
-</td>
-<td width="50%" valign="top">
-
-### Tools & Fundamentals
-
-Git & GitHub  
-Render  
-OOP  
-DBMS  
-Operating Systems  
-Computer Networks  
-CI/CD Fundamentals
-
-</td>
-</tr>
-</table>
+Git · GitHub · Render · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks · CI/CD Fundamentals
 
 ---
 
-## FEATURED PROJECTS
+## Featured Projects
 
-### 1. Intelligent Face Tracker
+### 01. Intelligent Face Tracker
 
-**Technologies:** Python, YOLOv8, OpenCV, InsightFace
+**Tech Stack:** Python · YOLOv8 · OpenCV · InsightFace
 
-- Developed a face detection and tracking application.
-- Implemented real-time face detection and visitor counting.
-- Used computer vision techniques to track faces and log events.
+Developed a real-time face detection and tracking application using computer vision techniques.
 
-### 2. Plant Disease Detection System
+- Implemented face detection and tracking.
+- Added visitor counting functionality.
+- Included event logging for tracking activities.
 
-**Technologies:** Python, TensorFlow, Keras, CNN, Flask, MySQL
+**GitHub:** [View Project](https://github.com/keerthika357)
 
-- Developed a deep learning application to identify plant diseases from leaf images.
-- Used a Convolutional Neural Network (CNN) for image classification.
-- Applied image preprocessing techniques to prepare images for prediction.
-- Integrated Flask and MySQL for application functionality.
+### 02. Plant Disease Detection System
 
-### 3. Job Title Explainer – AI Career Assistant
+**Tech Stack:** Python · TensorFlow · Keras · CNN · Flask · MySQL
 
-**Technologies:** Python, Gradio, Gemini API, Render
+Built a deep learning application to identify plant diseases from leaf images.
 
-- Built an AI-powered application that explains job roles in simple language.
-- Integrated the Gemini API to generate explanations for different job titles.
-- Developed an interactive interface using Gradio.
+- Developed a CNN-based image classification model.
+- Applied image preprocessing techniques.
+- Integrated Flask for the application interface.
+- Used MySQL for database functionality.
+
+**GitHub:** [View Project](https://github.com/keerthika357)
+
+### 03. Job Title Explainer – AI Career Assistant
+
+**Tech Stack:** Python · Gradio · Gemini API · Render
+
+Created an AI-powered application that explains different job roles in simple and understandable language.
+
+- Integrated the Gemini API to generate job-role explanations.
+- Built an interactive interface using Gradio.
 - Deployed the application using Render.
 
-**Live Demo:** https://job-title-explainer.onrender.com
+**Live Application:** [Try Job Title Explainer](https://job-title-explainer.onrender.com)
 
-### 4. To-Do List Web Application
+**GitHub:** [View Project](https://github.com/keerthika357/job-title-explainer)
 
-**Technologies:** React, Supabase, PostgreSQL
+### 04. To-Do List Web Application
 
-- Developed a web application to manage daily tasks.
+**Tech Stack:** React · Supabase · PostgreSQL
+
+Developed a web application to organize and manage daily tasks.
+
 - Implemented task creation, updating, and deletion.
-- Used Supabase for database and authentication functionality.
+- Integrated Supabase for database functionality.
+- Worked with authentication and PostgreSQL.
 
-**Live Demo:** https://t-o-d-o.lovable.app
-
----
-
-## DATA ANALYTICS LEARNING
-
-Currently developing practical knowledge in:
-
-- Microsoft Excel – Formulas, lookup functions, Pivot Tables, and data organization.
-- SQL – Queries, filtering, sorting, joins, and database operations.
-- Power BI – Data visualization, dashboard creation, and basic DAX.
-- Data Analysis – Data cleaning, preprocessing, and interpreting results.
+**Live Application:** [View To-Do App](https://t-o-d-o.lovable.app)
 
 ---
 
-## EDUCATION
+## Data Analytics – Currently Learning
 
-| Qualification | Institution | Year | Result |
-|---|---|---|---|
-| B.Tech – Computer Science and Business Systems | Dr. N.G.P. Institute of Technology | 2026 | CGPA: 7.53/10 |
-| Higher Secondary Certificate (HSC) | A.R.C. Matric Hr. Sec. School | 2022 | 87.5% |
-| Secondary School Leaving Certificate (SSLC) | A.R.C. Matric Hr. Sec. School | 2021 | 82.6% |
+I am actively developing my Data Analytics skills through practical exercises and hands-on learning.
+
+- **Excel:** Formulas, lookup functions, Pivot Tables, data organization, and reporting.
+- **SQL:** Queries, filtering, sorting, joins, and database operations.
+- **Power BI:** Data visualization, dashboard development, and basic DAX.
+- **Python:** Data handling, preprocessing, and analysis.
 
 ---
 
-## CERTIFICATIONS & LEARNING
+## Education
+
+**B.Tech – Computer Science and Business Systems**
+
+Dr. N.G.P. Institute of Technology | 2026
+
+CGPA: 7.53/10
+
+**Higher Secondary Certificate (HSC)**
+
+A.R.C. Matric Hr. Sec. School | 2022
+
+Percentage: 87.5%
+
+**Secondary School Leaving Certificate (SSLC)**
+
+A.R.C. Matric Hr. Sec. School | 2021
+
+Percentage: 82.6%
+
+---
+
+## Certifications & Learning
 
 - NPTEL – Internet of Things (IoT): 78%
 - Full Stack Web Development – IntrnForte
@@ -194,25 +156,24 @@ Currently developing practical knowledge in:
 
 ---
 
-## CAREER INTERESTS
+## Career Interests
 
-I am interested in opportunities where I can apply my technical knowledge, learn from experienced professionals, and contribute to real-world projects.
+I am looking forward to opportunities where I can apply my technical knowledge, improve my skills, collaborate with teams, and contribute to meaningful projects.
 
-- AI Engineer
-- Machine Learning Engineer
-- Data Analyst
-- Python Developer
-- Software Developer
+**Interested Roles:** AI Engineer · Data Analyst · Machine Learning Engineer · Python Developer · Software Developer
 
 ---
 
-## CONNECT WITH ME
+## Connect With Me
 
-- **Email:** keerthika22022004@gmail.com
-- **LinkedIn:** https://linkedin.com/in/keerthika-s-056173258
-- **GitHub:** https://github.com/keerthika357
-- **Portfolio:** https://keerthika357.github.io/keerthika-portfolio/
+**Email:** [keerthika22022004@gmail.com](mailto:keerthika22022004@gmail.com)
+
+**LinkedIn:** [linkedin.com/in/keerthika-s-056173258](https://linkedin.com/in/keerthika-s-056173258)
+
+**GitHub:** [github.com/keerthika357](https://github.com/keerthika357)
+
+**Portfolio:** [keerthika357.github.io/keerthika-portfolio](https://keerthika357.github.io/keerthika-portfolio/)
 
 ---
 
-*Thank you for visiting my profile!*
+*Thanks for visiting my GitHub profile. Feel free to explore my projects and connect with me!*
